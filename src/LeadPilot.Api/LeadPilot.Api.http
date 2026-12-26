@@ -1,0 +1,21 @@
+@LeadPilot_HostAddress = http://localhost:5095
+
+### Health Check
+GET {{LeadPilot_HostAddress}}/api/health
+Accept: application/json
+
+### Dashboard Metrics
+GET {{LeadPilot_HostAddress}}/api/dashboard/metrics
+Accept: application/json
+
+### LinkedIn-Only Search Templates
+GET {{LeadPilot_HostAddress}}/api/discovery/search-templates
+Accept: application/json
+
+### Validate LinkedIn URL
+POST {{LeadPilot_HostAddress}}/api/discovery/validate-url
+Content-Type: application/json
+
+{
+  "url": "https://www.linkedin.com/in/example-profile"
+}

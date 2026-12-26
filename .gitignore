@@ -1,0 +1,52 @@
+# .NET / Visual Studio
+.vs/
+bin/
+obj/
+publish/
+out/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cache
+TestResults/
+coverage/
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+src/LeadPilot.Api/wwwroot/
+
+# Databases & Local Data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+data/
+keys/
+
+# Logs
+*.log
+logs/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.pem
+*.key
+*.p12
+*.cer
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
